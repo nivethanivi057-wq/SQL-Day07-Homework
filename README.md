@@ -6,7 +6,7 @@
 - Verified 6 database tables.
 
 ### Question 1: Branches
-TrustBank has 11 branches across 7 cities:
+TrustBank has 12 branches across 7 cities:
 Bengaluru, Chennai, Coimbatore, Hyderabad,
 Kochi, Madurai and Tiruchirappalli.
 
